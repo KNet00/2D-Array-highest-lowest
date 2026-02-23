@@ -1,0 +1,45 @@
+#include  <iostream>
+using namespace std;
+int main(){
+    int rows, columns;
+    
+    cout << "How many rows to input??";
+    cin >> rows;
+    
+    cout << "How many columns to input??";
+    cin >> columns;
+    
+    int arr[100][100];
+    
+    for (int i = 0; i < rows; i++) {
+        for (int j = 0; j < columns; j++) {
+            cout << "Enter a number: [" << i+1 << "][" << j+1 << "]: ";
+            cin >> arr[i][j];
+        }
+}
+
+    cout << "\nThe numbers are:\n";
+        for (int i = 0; i < rows; i++) {
+            for (int j = 0; j < columns; j++) {
+                cout << arr[i][j] << " ";
+}
+                cout << endl;
+}
+
+    int highest = arr[0][0];
+    int lowest = arr[0][0];
+    
+        for (int i = 0; i <  rows; i++) {
+            for (int j = 0; j < columns; j++) {
+                if (arr[i][j] > highest) {
+                    highest = arr[i][j];
+                }
+                if (arr[i][j] < lowest) {
+                    lowest = arr[i][j];
+                }
+}
+}
+
+    cout << "\nThe highest number is:" << highest << endl;
+    cout << "The lowest number is:" << lowest << endl;
+}
